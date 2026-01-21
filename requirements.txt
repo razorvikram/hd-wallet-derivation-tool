@@ -1,0 +1,6 @@
+mnemonic
+eth-account
+hdwallet
+numpy
+numba
+tk
